@@ -11,8 +11,7 @@ font-family: 'Share Tech Mono', monospace;
 padding-top: 150px;
     }
 button{
-    font-family: inherit;
-    background-color: lch(53.23% 104.58 40 / 0.418);
+    background-color: red;
     color: white;
     font-size: 26px;
     padding: 26px;
@@ -21,7 +20,7 @@ button{
     transition: 0.3s;
 }
 button:hover {
-    background-color: hsl(0, 10%, 6%);
+    background-color: black;
     cursor: pointer;
     transform: scale(1.1);
 }
@@ -34,9 +33,7 @@ button:hover {
 nav {
     background-color: #252525;
     padding: 20px;
-    position: fixed;
-    top: 0;
-    left: 0;
+
     width: 100%;
     box-sizing: border-box;
 }
@@ -96,7 +93,6 @@ h1 {
     color: #72ff95;
     font-size: 42px;
     letter-spacing: 3px;
-    text-shadow: 0 0 15px #00ff5577;
 }
 @keyframes pulse {
     0% {
@@ -122,7 +118,6 @@ h1 {
     border: 2px solid gray;
     border-radius: 10px;
     margin: 20px auto;
-    overflow: hidden;
 }
 
 #dangerFill {
@@ -155,8 +150,6 @@ h1 {
     width: 12px;
     height: 12px;
     border-radius: 50%;
-    pointer-events: none;
-    z-index: 1000;
 }
 @keyframes screenShake {
     0%   { transform: translate(0, 0); }
@@ -178,12 +171,10 @@ h1 {
     border-radius: 50%;
     filter: blur(8px);
     pointer-events: none;
-    z-index: 1001;
 }
 .error {
     font-size: 120px;
     color: red;
-    text-shadow: 0 0 30px red;
     margin-bottom: 20px;
 }
 html {
@@ -201,9 +192,7 @@ html {
     border: 1px solid #39564a;
     border-radius: 12px;
     text-align: left;
-    line-height: 1.8;
     font-size: 18px;
-    box-shadow: 0 0 30px #00ff5515;
 }
 
 .document h1 {
@@ -224,31 +213,7 @@ html {
 .document li {
     margin-bottom: 10px;
 }
-@media (max-width: 600px) {
 
-    body {
-        padding-top: 100px;
-    }
-
-    h1 {
-        font-size: 28px;
-    }
-
-    .document {
-        padding: 18px;
-        font-size: 16px;
-    }
-
-    .danger {
-        width: 150px;
-        height: 150px;
-    }
-
-    nav a {
-        margin: 8px;
-        font-size: 14px;
-    }
-}
 .profile {
     width: 220px;
     max-width: 100%;
@@ -263,11 +228,9 @@ html {
 
 .profile:hover {
     transform: scale(1.1) rotate(-5deg);
-    box-shadow: 0 0 30px red;
 }
 .identity {
     background-color: #080e12;
-    border-left: 4px solid #72ff95;
     padding: 20px;
     margin: 25px 0;
     border-radius: 6px;
