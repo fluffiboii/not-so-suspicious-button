@@ -243,3 +243,116 @@ html {
 .identity strong {
     color: #72ff95;
 }
+
+.intro {
+    padding: 100px 20px;
+}
+
+.intro h1 {
+    font-size: 40px;
+}
+
+.intro a {
+    color: lightgreen;
+    transition: 0.3s;
+}
+
+.intro a:hover {
+    color: white;
+}
+
+.section {
+    max-width: 700px;
+    margin: 50px auto;
+    padding: 30px;
+    border: 1px solid gray;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.section:hover {
+    border-color: lightgreen;
+}
+
+.larry-img {
+    width: 150px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.larry-img:hover {
+    transform: rotate(5deg);
+}
+
+.section a {
+    color: lightgreen;
+}
+
+.section a:hover {
+    color: white;
+}
+
+details {
+    padding: 15px;
+    margin: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+details:hover {
+    background-color: #222;
+}
+
+summary {
+    cursor: pointer;
+}
+
+hr {
+    width: 80%;
+    border: 1px solid gray;
+    margin: 50px auto;
+}
+
+#experiment {
+    padding: 30px;
+}
+
+footer {
+    margin-top: 80px;
+    padding: 25px;
+    border-top: 1px solid gray;
+}
+
+footer a {
+    color: lightgreen;
+}
+
+footer a:hover {
+    color: white;
+}
+
+.experiment-table {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.experiment-table th,
+.experiment-table td {
+    border: 1px solid gray;
+    padding: 12px;
+    text-align: left;
+}
+
+.experiment-table th {
+    background-color: #222;
+    color: lightgreen;
+}
+
+.experiment-table tr {
+    transition: 0.3s;
+}
+
+.experiment-table tr:hover {
+    background-color: #333;
+}
